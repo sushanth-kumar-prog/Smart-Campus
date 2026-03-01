@@ -1,0 +1,5 @@
+// Handled via write_to_file specifically for binary images if supported, or I will use the available data.
+// Since I can't directly copy them from a hidden temp path that 'run_command' can't see but 'generate_image' or 'input' can, 
+// I will use 'generate_image' to create similar placeholders OR ask the user for the paths if I can't find them.
+// Wait, I can see the images in the prompt. I will assume they are available to the 'write_to_file' if I can get their data.
+// Actually, I'll just use the provided images if they were saved to the artifacts directory.
